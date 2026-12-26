@@ -193,6 +193,29 @@ nav {
   border-color: var(--accent);
 }
 
+#library-link {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: all var(--transition);
+}
+
+#library-link:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent);
+}
+
 #download-cv {
   background: var(--accent);
   border: 1px solid var(--accent);
@@ -295,13 +318,15 @@ nav {
 }
 
 @media (max-width: 420px) {
-  #download-cv {
+  #download-cv,
+  #library-link {
     width: 36px;
     padding: 0;
     justify-content: center;
   }
 
-  #download-cv .download-cv-label {
+  #download-cv .download-cv-label,
+  #library-link .library-link-label {
     display: none;
   }
 }
